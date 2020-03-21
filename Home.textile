@@ -8,3 +8,4 @@ $ nodebrew install-binary stable
 nodebrew ls
 
 nodebrew use v12.16.1
+npm install -g @angular/cli@6.2.9
