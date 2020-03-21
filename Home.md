@@ -1,1 +1,2 @@
-Welcome to the sample-angular wiki!
+### homebrewインストール
+### nodejsインストール
